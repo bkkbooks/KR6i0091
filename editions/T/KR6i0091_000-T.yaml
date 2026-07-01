@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0091/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 維摩經疏卷第三．第六
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2772.xml
+    old_id: T85n2772
+hash: sha256:ad1b815a73abd7e246b147b6038b2f1e92f437a90ebd7c2b22fa3a172e4b2987

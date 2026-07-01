@@ -1,0 +1,114 @@
+canonical_identifier: bkk:krp/KR6i0091/v1
+canonical_location: https://kanripo.org/bkk/KR6i0091/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 維摩經疏卷第三．第六
+  identifiers:
+    alt_id:
+    - T85n2772
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2772.xml
+    old_id: T85n2772
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0091_000.yaml, hash: 'sha256:ad1b815a73abd7e246b147b6038b2f1e92f437a90ebd7c2b22fa3a172e4b2987'}
+  - {seq: 3, filename: KR6i0091_003.yaml, hash: 'sha256:fb353218e87ee90bb8b4849dde3f1312a4ee4ca2fcd36648f5213d4ccc07b577'}
+  - {seq: 6, filename: KR6i0091_006.yaml, hash: 'sha256:20c0cc27a2a5131dd40cecda36c8fa36a56f68bdcb7ba42dddf3d31da331b52c'}
+  markers:
+  - {seq: 3, role: markers, filename: assets/KR6i0091_003.markers.yaml, hash: 'sha256:2a1f21bdd294a292cd14cc8d429749d0c793087af7e45af1b01e02c4373b98f8'}
+  - {seq: 6, role: markers, filename: assets/KR6i0091_006.markers.yaml, hash: 'sha256:e7e42fa1316eb80e49b10d3bf735c4dbfdf91a46ffa732be7311752a6da1d635'}
+table_of_contents:
+- ref:
+    seq: 3
+    marker_id: KR6i0091_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 33436
+  label: 維摩經疏卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0091_T_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 3 弟子品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0091_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 35744
+  label: 維摩經疏卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0091_T_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 10 香積佛品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0091_T_006-mulu-2
+    span:
+    - body
+    - 10249
+    - 10249
+  label: 11 菩薩行品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0091_T_006-mulu-3
+    span:
+    - body
+    - 20806
+    - 20806
+  label: 12 見阿閦佛品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0091_T_006-mulu-4
+    span:
+    - body
+    - 27051
+    - 27051
+  label: 13 法供養品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0091_T_006-mulu-5
+    span:
+    - body
+    - 34159
+    - 34159
+  label: 14 囑累品
+  type: mulu
+  level: 1
+hash: sha256:713d71d4738d29f0c056fd5c9838802839d7b61a6e86b996e8c546ed13c4c782
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
